@@ -67,3 +67,4 @@ async function refresh(){ $('status').textContent='Updating…';let errs=[];awai
 $('refresh').onclick=refresh;refresh();setInterval(refresh,10000);setInterval(()=>{if(marketClose){let ms=new Date(marketClose)-Date.now();$('countdown').textContent=ms>0?Math.floor(ms/60000)+'m '+Math.floor(ms%60000/1000)+'s remaining':'Market closing/closed';}},1000);
 </script>
 </body></html>
+
